@@ -1,3 +1,4 @@
+An app to browse articles from the New York Times feeds. It has infinite scrolling and a very modern UI with a very responsive design.
 ## [APP LINK](https://articles-app.arunabharjun.vercel.app/)
 ![](https://arunabharjun.com/api/project/photo/articles-app)
 
