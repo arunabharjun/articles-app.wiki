@@ -1,3 +1,5 @@
+### [📱 APP LINK](https://github.com/arunabharjun/articles-app/wiki/Articles-Browsing-app-with-infinite-scrolling-using-Next.js#app-link)
+
 ### [▶️ Getting Started](https://github.com/arunabharjun/articles-app/wiki/Articles-Browsing-app-with-infinite-scrolling-using-Next.js#%EF%B8%8F-getting-started)
 
 ### [🔑 Creating your API key](https://github.com/arunabharjun/articles-app/wiki/Articles-Browsing-app-with-infinite-scrolling-using-Next.js#-creating-your-api-key-from-httpsdevelopernytimescomapis)
