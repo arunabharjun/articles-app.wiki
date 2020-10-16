@@ -1,4 +1,3 @@
-# Articles Browsing app with infinite scrolling using Next.js
 ## [APP LINK](https://articles-app.arunabharjun.vercel.app/)
 ![](https://arunabharjun.com/api/project/photo/articles-app)
 
